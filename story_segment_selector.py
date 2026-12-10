@@ -28,7 +28,7 @@ class GAPStorySegmentSelector:
     RETURN_TYPES = ("STRING", "FLOAT", "INT", "INT", "INT", "STRING", "STRING", "BOOLEAN", "STRING")
     RETURN_NAMES = ("prompt", "duration", "frame_length", "width", "height", "soundscape", "music_notes", "is_last_segment", "summary")
     FUNCTION = "select_segment"
-    CATEGORY = "Geekatplay/StoryTeller"
+    CATEGORY = "Geekatplay Studio - Vladimir Chopine/StoryTeller"
 
     @classmethod
     def VALIDATE_INPUTS(cls, **kwargs):

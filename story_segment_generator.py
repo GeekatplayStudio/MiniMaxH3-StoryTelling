@@ -399,7 +399,7 @@ class GAPSegmentGenerator:
     RETURN_TYPES = ("GAP_SEGMENT", "STRING", "FLOAT", "INT")
     RETURN_NAMES = ("segment", "prompt_preview", "duration", "frame_length")
     FUNCTION = "generate_segment"
-    CATEGORY = "Geekatplay/StoryTeller"
+    CATEGORY = "Geekatplay Studio - Vladimir Chopine/StoryTeller"
     DESCRIPTION = ("Rewrites a keyframe description into MiniMax H3 prompt syntax and "
                    "picks a 3s-10s segment length from scene complexity.")
 

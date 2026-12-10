@@ -81,7 +81,7 @@ class GAPStoryVideoStitcher:
     RETURN_TYPES = ("VIDEO", "IMAGE", "AUDIO", "FLOAT", "INT")
     RETURN_NAMES = ("video", "frames", "audio", "duration_seconds", "frame_count")
     FUNCTION = "stitch_videos"
-    CATEGORY = "Geekatplay/StoryTeller"
+    CATEGORY = "Geekatplay Studio - Vladimir Chopine/StoryTeller"
 
     @classmethod
     def VALIDATE_INPUTS(cls, **kwargs):

@@ -138,7 +138,7 @@ class GAPStoryTellerBatchRenderer:
     RETURN_TYPES = ("VIDEO", "IMAGE", "AUDIO", "STRING", "STRING")
     RETURN_NAMES = ("video", "frames", "audio", "segment_paths", "segment_prompts")
     FUNCTION = "render_story"
-    CATEGORY = "Geekatplay/StoryTeller"
+    CATEGORY = "Geekatplay Studio - Vladimir Chopine/StoryTeller"
 
     @classmethod
     def VALIDATE_INPUTS(cls, **kwargs):

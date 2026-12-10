@@ -55,7 +55,7 @@ class GAPKeyframeInput:
     RETURN_TYPES = ("GAP_KEYFRAME",)
     RETURN_NAMES = ("keyframe",)
     FUNCTION = "build_keyframe"
-    CATEGORY = "Geekatplay/StoryTeller"
+    CATEGORY = "Geekatplay Studio - Vladimir Chopine/StoryTeller"
     DESCRIPTION = "One keyframe image plus a description of the shot that starts at it."
 
     @classmethod

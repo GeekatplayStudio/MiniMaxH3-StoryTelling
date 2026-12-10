@@ -279,7 +279,7 @@ class GAPLipsyncSplitter:
     RETURN_TYPES = ("GAP_LIPSYNC_PLAN", "STRING", "INT", "IMAGE")
     RETURN_NAMES = ("plan", "split_report", "segment_count", "segment_thumbnails")
     FUNCTION = "split"
-    CATEGORY = "Geekatplay/StoryTeller"
+    CATEGORY = "Geekatplay Studio - Vladimir Chopine/StoryTeller"
     DESCRIPTION = "Splits a video and its speech into MiniMax H3 segments on word boundaries."
 
     @classmethod
@@ -471,7 +471,7 @@ class GAPLipsyncRenderer:
     RETURN_NAMES = ("video", "frames", "audio", "segment_paths", "render_report",
                     "segment_thumbnails", "segment_prompts")
     FUNCTION = "render"
-    CATEGORY = "Geekatplay/StoryTeller"
+    CATEGORY = "Geekatplay Studio - Vladimir Chopine/StoryTeller"
     DESCRIPTION = "Renders a lipsync plan segment by segment and reassembles it."
 
     @classmethod

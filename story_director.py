@@ -884,7 +884,7 @@ class GAPStoryDirector:
     RETURN_TYPES = ("GAP_STORY_PLAN", "STRING", "STRING", "STRING", "INT", "INT", "INT", "INT")
     RETURN_NAMES = ("story_plan", "story_summary", "character_bible", "prompts_preview", "segment_count", "width", "height", "frame_length")
     FUNCTION = "generate_story"
-    CATEGORY = "Geekatplay/StoryTeller"
+    CATEGORY = "Geekatplay Studio - Vladimir Chopine/StoryTeller"
 
     @classmethod
     def VALIDATE_INPUTS(cls, **kwargs):

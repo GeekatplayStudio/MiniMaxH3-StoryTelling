@@ -198,7 +198,7 @@ class GAPSegmentManager(io.ComfyNode):
         return io.Schema(
             node_id="GAPSegmentManager",
             display_name="Segment Manager - Keyframe Chain (Geekatplay Studio)",
-            category="Geekatplay/StoryTeller",
+            category="Geekatplay Studio - Vladimir Chopine/StoryTeller",
             description=(
                 "Renders a chain of keyframes as one continuous video. Each connected "
                 "segment's image is the opening frame of its own segment and the closing "
